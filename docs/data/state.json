@@ -2,7 +2,7 @@
  "version": 1,
  "cree": "2026-11-05T15:07:36.596114+00:00",
  "capital": 1000.0,
- "derniere_maj": "2027-01-01T22:00:53.971724+00:00",
+ "derniere_maj": "2027-01-01T22:19:23.969558+00:00",
  "dernier_jour": "2026-12-31",
  "base_prix": {
   "BTC": 77545.0,
@@ -245,7 +245,7 @@
  ],
  "variantes": {
   "A": {
-   "cash": 858.6854488967537,
+   "cash": 858.6850763682729,
    "positions": {
     "ETH": {
      "unites": 0.0672255544523739,
@@ -253,7 +253,7 @@
      "ouverture": "2027-01-01T00:00:59.772564+00:00",
      "stop": 917.1047693361455,
      "frais": 0.08051184497045494,
-     "funding": 0.02705227646209812,
+     "funding": 0.02742480494287707,
      "realise": 0.0,
      "levier_max": 1.0,
      "etape": 0.3333333333333333,
@@ -540,12 +540,12 @@
     ]
    ],
    "frais": 0.889387268047816,
-   "funding": 0.465490199960826,
+   "funding": 0.465862728441605,
    "pic": 1000.0,
    "dd_max": 0.035904881721924076
   },
   "B": {
-   "cash": 790.9926003473971,
+   "cash": 790.9920512486866,
    "positions": {
     "ETH": {
      "unites": 0.09908897485355067,
@@ -553,7 +553,7 @@
      "ouverture": "2027-01-01T00:00:59.772564+00:00",
      "stop": 917.1047693361455,
      "frais": 0.11867267212116928,
-     "funding": 0.039874454943814655,
+     "funding": 0.040423553654339806,
      "realise": 0.0,
      "levier_max": 1.5,
      "etape": 0.3333333333333333,
@@ -840,12 +840,12 @@
     ]
    ],
    "frais": 1.3321090702878189,
-   "funding": 0.6935919762892607,
+   "funding": 0.6941410749997858,
    "pic": 1000.0,
    "dd_max": 0.053635887082235434
   },
   "C": {
-   "cash": 858.6854488967537,
+   "cash": 858.6850763682729,
    "positions": {
     "ETH": {
      "unites": 0.0672255544523739,
@@ -853,7 +853,7 @@
      "ouverture": "2027-01-01T00:00:59.772564+00:00",
      "stop": 917.1047693361455,
      "frais": 0.08051184497045494,
-     "funding": 0.02705227646209812,
+     "funding": 0.02742480494287707,
      "realise": 0.0,
      "levier_max": 1.0,
      "etape": 0.3333333333333333,
@@ -1140,13 +1140,13 @@
     ]
    ],
    "frais": 0.889387268047816,
-   "funding": 0.465490199960826,
+   "funding": 0.465862728441605,
    "pic": 1000.0,
    "dd_max": 0.035904881721924076
   }
  },
  "vue": {
-  "maj": "2027-01-01T22:00:53.971724+00:00",
+  "maj": "2027-01-01T22:19:23.969558+00:00",
   "sources": {
    "BTC": "Coinbase",
    "ETH": "Coinbase",
@@ -1160,7 +1160,7 @@
   },
   "tokens": {
    "BTC": {
-    "prix": 47768.04,
+    "prix": 47709.23,
     "cloture": 49315.76,
     "m50": 53520.4766,
     "m100": 67320.4513,
@@ -1172,7 +1172,7 @@
     "jour": "2026-12-31"
    },
    "ETH": {
-    "prix": 1568.0,
+    "prix": 1574.38,
     "cloture": 1597.38,
     "m50": 1595.2122,
     "m100": 2018.6993,
@@ -1184,7 +1184,7 @@
     "jour": "2026-12-31"
    },
    "SOL": {
-    "prix": 59.21,
+    "prix": 59.29,
     "cloture": 59.72,
     "m50": 64.5812,
     "m100": 84.9356,
@@ -1199,10 +1199,10 @@
   "variantes": {
    "A": {
     "nom": "A - Prudent x1",
-    "equity": 964.1,
-    "pct": -3.59,
+    "equity": 964.52,
+    "pct": -3.55,
     "cash": 858.69,
-    "exposition": 105.41,
+    "exposition": 105.84,
     "levier_effectif": 0.11,
     "baisse_max_pct": 3.6,
     "nb_trades": 3,
@@ -1215,18 +1215,18 @@
       "sens": "LONG",
       "levier": 1.0,
       "etage": 1,
-      "valeur": 105.41,
-      "pct_compte": 10.9,
+      "valeur": 105.84,
+      "pct_compte": 11.0,
       "prix_entree": 1596.85,
-      "prix": 1568.0,
-      "variation_prix_pct": -1.81,
-      "pnl_latent_usd": -1.94,
-      "pnl_net_usd": -2.05,
-      "pnl_pct_compte": -0.21,
+      "prix": 1574.38,
+      "variation_prix_pct": -1.41,
+      "pnl_latent_usd": -1.51,
+      "pnl_net_usd": -1.62,
+      "pnl_pct_compte": -0.17,
       "stop_protection": 917.1047693361455,
-      "stop_dist_pct": -41.5,
+      "stop_dist_pct": -41.7,
       "sortie_totale": 1595.2122,
-      "sortie_dist_pct": 1.7,
+      "sortie_dist_pct": 1.3,
       "reduction_prochaine": null,
       "ouverture": "2027-01-01T00:00:59.772564+00:00",
       "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1",
@@ -1280,10 +1280,10 @@
    },
    "B": {
     "nom": "B - x1,5 fixe",
-    "equity": 946.36,
-    "pct": -5.36,
+    "equity": 947.0,
+    "pct": -5.3,
     "cash": 790.99,
-    "exposition": 155.37,
+    "exposition": 156.0,
     "levier_effectif": 0.16,
     "baisse_max_pct": 5.4,
     "nb_trades": 3,
@@ -1296,18 +1296,18 @@
       "sens": "LONG",
       "levier": 1.5,
       "etage": 1,
-      "valeur": 155.37,
-      "pct_compte": 16.4,
+      "valeur": 156.0,
+      "pct_compte": 16.5,
       "prix_entree": 1596.85,
-      "prix": 1568.0,
-      "variation_prix_pct": -1.81,
-      "pnl_latent_usd": -2.86,
-      "pnl_net_usd": -3.02,
-      "pnl_pct_compte": -0.32,
+      "prix": 1574.38,
+      "variation_prix_pct": -1.41,
+      "pnl_latent_usd": -2.23,
+      "pnl_net_usd": -2.39,
+      "pnl_pct_compte": -0.25,
       "stop_protection": 917.1047693361455,
-      "stop_dist_pct": -41.5,
+      "stop_dist_pct": -41.7,
       "sortie_totale": 1595.2122,
-      "sortie_dist_pct": 1.7,
+      "sortie_dist_pct": 1.3,
       "reduction_prochaine": null,
       "ouverture": "2027-01-01T00:00:59.772564+00:00",
       "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1.5",
@@ -1361,10 +1361,10 @@
    },
    "C": {
     "nom": "C - Module (max x1,5)",
-    "equity": 964.1,
-    "pct": -3.59,
+    "equity": 964.52,
+    "pct": -3.55,
     "cash": 858.69,
-    "exposition": 105.41,
+    "exposition": 105.84,
     "levier_effectif": 0.11,
     "baisse_max_pct": 3.6,
     "nb_trades": 3,
@@ -1377,18 +1377,18 @@
       "sens": "LONG",
       "levier": 1.0,
       "etage": 1,
-      "valeur": 105.41,
-      "pct_compte": 10.9,
+      "valeur": 105.84,
+      "pct_compte": 11.0,
       "prix_entree": 1596.85,
-      "prix": 1568.0,
-      "variation_prix_pct": -1.81,
-      "pnl_latent_usd": -1.94,
-      "pnl_net_usd": -2.05,
-      "pnl_pct_compte": -0.21,
+      "prix": 1574.38,
+      "variation_prix_pct": -1.41,
+      "pnl_latent_usd": -1.51,
+      "pnl_net_usd": -1.62,
+      "pnl_pct_compte": -0.17,
       "stop_protection": 917.1047693361455,
-      "stop_dist_pct": -41.5,
+      "stop_dist_pct": -41.7,
       "sortie_totale": 1595.2122,
-      "sortie_dist_pct": 1.7,
+      "sortie_dist_pct": 1.3,
       "reduction_prochaine": null,
       "ouverture": "2027-01-01T00:00:59.772564+00:00",
       "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1",
@@ -1442,8 +1442,8 @@
    }
   },
   "garder": {
-   "equity": 643.73,
-   "pct": -35.63
+   "equity": 644.68,
+   "pct": -35.53
   }
  }
 }
