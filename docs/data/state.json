@@ -2,8 +2,8 @@
  "version": 1,
  "cree": "2026-11-05T15:07:36.596114+00:00",
  "capital": 1000.0,
- "derniere_maj": "2027-01-01T23:01:15.496681+00:00",
- "dernier_jour": "2026-12-31",
+ "derniere_maj": "2027-01-02T00:01:00.790506+00:00",
+ "dernier_jour": "2027-01-01",
  "base_prix": {
   "BTC": 77545.0,
   "ETH": 2326.3,
@@ -241,27 +241,16 @@
   [
    "2026-12-31",
    656.71
+  ],
+  [
+   "2027-01-01",
+   636.96
   ]
  ],
  "variantes": {
   "A": {
-   "cash": 858.6842406708055,
-   "positions": {
-    "ETH": {
-     "unites": 0.0672255544523739,
-     "prix_moyen": 1596.85,
-     "ouverture": "2027-01-01T00:00:59.772564+00:00",
-     "stop": 917.1047693361455,
-     "frais": 0.08051184497045494,
-     "funding": 0.028260502410336025,
-     "realise": 0.0,
-     "levier_max": 1.0,
-     "etape": 0.3333333333333333,
-     "levier": 1.0,
-     "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1",
-     "mise_initiale": 107.34912662727325
-    }
-   },
+   "cash": 962.7702568016006,
+   "positions": {},
    "attente": {
     "BTC": 0,
     "ETH": 0,
@@ -301,6 +290,18 @@
      "prix_sortie": 71333.5,
      "variation_prix_pct": -8.01,
      "net_usd": -11.73,
+     "levier_max": 1.0,
+     "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
+    },
+    {
+     "token": "ETH",
+     "ouverture": "2027-01-01T00:00:59.772564+00:00",
+     "cloture": "2027-01-02T00:01:00.790506+00:00",
+     "duree_jours": 1.0,
+     "prix_entree": 1596.85,
+     "prix_sortie": 1549.49,
+     "variation_prix_pct": -2.97,
+     "net_usd": -3.37,
      "levier_max": 1.0,
      "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
     }
@@ -537,31 +538,20 @@
     [
      "2026-12-31",
      966.06
+    ],
+    [
+     "2027-01-01",
+     962.77
     ]
    ],
-   "frais": 0.889387268047816,
-   "funding": 0.46669842590906396,
+   "frais": 0.9675112613241226,
+   "funding": 0.4678826702464472,
    "pic": 1000.0,
-   "dd_max": 0.036381374617850515
+   "dd_max": 0.037229743198399445
   },
   "B": {
-   "cash": 790.9908194491721,
-   "positions": {
-    "ETH": {
-     "unites": 0.09908897485355067,
-     "prix_moyen": 1596.85,
-     "ouverture": "2027-01-01T00:00:59.772564+00:00",
-     "stop": 917.1047693361455,
-     "frais": 0.11867267212116928,
-     "funding": 0.04165535316886642,
-     "realise": 0.0,
-     "levier_max": 1.5,
-     "etape": 0.3333333333333333,
-     "levier": 1.5,
-     "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1.5",
-     "mise_initiale": 158.23022949489237
-    }
-   },
+   "cash": 944.4112965134029,
+   "positions": {},
    "attente": {
     "BTC": 0,
     "ETH": 0,
@@ -601,6 +591,18 @@
      "prix_sortie": 71333.5,
      "variation_prix_pct": -8.01,
      "net_usd": -17.51,
+     "levier_max": 1.5,
+     "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
+    },
+    {
+     "token": "ETH",
+     "ouverture": "2027-01-01T00:00:59.772564+00:00",
+     "cloture": "2027-01-02T00:01:00.790506+00:00",
+     "duree_jours": 1.0,
+     "prix_entree": 1596.85,
+     "prix_sortie": 1549.49,
+     "variation_prix_pct": -2.97,
+     "net_usd": -4.97,
      "levier_max": 1.5,
      "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
     }
@@ -837,31 +839,20 @@
     [
      "2026-12-31",
      949.26
+    ],
+    [
+     "2027-01-01",
+     944.41
     ]
    ],
-   "frais": 1.3321090702878189,
-   "funding": 0.6953728745143124,
+   "frais": 1.44726210202219,
+   "funding": 0.6971184243773568,
    "pic": 1000.0,
-   "dd_max": 0.05433822703267499
+   "dd_max": 0.05558870348659706
   },
   "C": {
-   "cash": 858.6842406708055,
-   "positions": {
-    "ETH": {
-     "unites": 0.0672255544523739,
-     "prix_moyen": 1596.85,
-     "ouverture": "2027-01-01T00:00:59.772564+00:00",
-     "stop": 917.1047693361455,
-     "frais": 0.08051184497045494,
-     "funding": 0.028260502410336025,
-     "realise": 0.0,
-     "levier_max": 1.0,
-     "etape": 0.3333333333333333,
-     "levier": 1.0,
-     "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1",
-     "mise_initiale": 107.34912662727325
-    }
-   },
+   "cash": 962.7702568016006,
+   "positions": {},
    "attente": {
     "BTC": 0,
     "ETH": 0,
@@ -901,6 +892,18 @@
      "prix_sortie": 71333.5,
      "variation_prix_pct": -8.01,
      "net_usd": -11.73,
+     "levier_max": 1.0,
+     "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
+    },
+    {
+     "token": "ETH",
+     "ouverture": "2027-01-01T00:00:59.772564+00:00",
+     "cloture": "2027-01-02T00:01:00.790506+00:00",
+     "duree_jours": 1.0,
+     "prix_entree": 1596.85,
+     "prix_sortie": 1549.49,
+     "variation_prix_pct": -2.97,
+     "net_usd": -3.37,
      "levier_max": 1.0,
      "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
     }
@@ -1137,16 +1140,20 @@
     [
      "2026-12-31",
      966.06
+    ],
+    [
+     "2027-01-01",
+     962.77
     ]
    ],
-   "frais": 0.889387268047816,
-   "funding": 0.46669842590906396,
+   "frais": 0.9675112613241226,
+   "funding": 0.4678826702464472,
    "pic": 1000.0,
-   "dd_max": 0.036381374617850515
+   "dd_max": 0.037229743198399445
   }
  },
  "vue": {
-  "maj": "2027-01-01T23:01:15.496681+00:00",
+  "maj": "2027-01-02T00:01:00.790506+00:00",
   "sources": {
    "BTC": "Coinbase",
    "ETH": "Coinbase",
@@ -1160,86 +1167,74 @@
   },
   "tokens": {
    "BTC": {
-    "prix": 47531.8,
-    "cloture": 49315.76,
-    "m50": 53520.4766,
-    "m100": 67320.4513,
-    "m200": 68015.7297,
-    "atr": 2547.2542188712664,
+    "prix": 47347.86,
+    "cloture": 47347.86,
+    "m50": 53040.0358,
+    "m100": 66950.1468,
+    "m200": 67921.085,
+    "atr": 2552.5503460947475,
     "etage": 0,
-    "dist_atr": -1.65,
-    "sortie_totale": 53520.4766,
-    "jour": "2026-12-31"
+    "dist_atr": -2.23,
+    "sortie_totale": 53040.0358,
+    "jour": "2027-01-01"
    },
    "ETH": {
-    "prix": 1560.93,
-    "cloture": 1597.38,
-    "m50": 1595.2122,
-    "m100": 2018.6993,
-    "m200": 2032.4656,
-    "atr": 84.96815383281175,
-    "etage": 1,
-    "dist_atr": 0.03,
-    "sortie_totale": 1595.2122,
-    "jour": "2026-12-31"
+    "prix": 1549.49,
+    "cloture": 1549.49,
+    "m50": 1585.8548,
+    "m100": 2007.3554000000001,
+    "m200": 2031.2379999999998,
+    "atr": 85.1397142733252,
+    "etage": 0,
+    "dist_atr": -0.43,
+    "sortie_totale": 1585.8548,
+    "jour": "2027-01-01"
    },
    "SOL": {
-    "prix": 58.95,
-    "cloture": 59.72,
-    "m50": 64.5812,
-    "m100": 84.9356,
-    "m200": 84.7423,
-    "atr": 3.3505468941386702,
+    "prix": 58.57,
+    "cloture": 58.57,
+    "m50": 64.12020000000001,
+    "m100": 84.3714,
+    "m200": 84.6655,
+    "atr": 3.3233649731287653,
     "etage": 0,
-    "dist_atr": -1.45,
-    "sortie_totale": 64.5812,
-    "jour": "2026-12-31"
+    "dist_atr": -1.67,
+    "sortie_totale": 64.12020000000001,
+    "jour": "2027-01-01"
    }
   },
   "variantes": {
    "A": {
     "nom": "A - Prudent x1",
-    "equity": 963.62,
-    "pct": -3.64,
-    "cash": 858.68,
-    "exposition": 104.93,
-    "levier_effectif": 0.11,
-    "baisse_max_pct": 3.6,
-    "nb_trades": 3,
+    "equity": 962.77,
+    "pct": -3.72,
+    "cash": 962.77,
+    "exposition": 0,
+    "levier_effectif": 0.0,
+    "baisse_max_pct": 3.7,
+    "nb_trades": 4,
     "gagnants": 0,
-    "frais": 0.89,
+    "frais": 0.97,
     "funding": 0.47,
-    "positions": [
-     {
-      "token": "ETH",
-      "sens": "LONG",
-      "levier": 1.0,
-      "etage": 1,
-      "valeur": 104.93,
-      "pct_compte": 10.9,
-      "prix_entree": 1596.85,
-      "prix": 1560.93,
-      "variation_prix_pct": -2.25,
-      "pnl_latent_usd": -2.41,
-      "pnl_net_usd": -2.52,
-      "pnl_pct_compte": -0.26,
-      "stop_protection": 917.1047693361455,
-      "stop_dist_pct": -41.2,
-      "sortie_totale": 1595.2122,
-      "sortie_dist_pct": 2.2,
-      "reduction_prochaine": null,
-      "ouverture": "2027-01-01T00:00:59.772564+00:00",
-      "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1",
-      "frais": 0.08,
-      "funding": 0.03
-     }
-    ],
+    "positions": [],
     "attente": {
      "BTC": 0,
      "ETH": 0,
      "SOL": 0
     },
     "trades_recents": [
+     {
+      "token": "ETH",
+      "ouverture": "2027-01-01T00:00:59.772564+00:00",
+      "cloture": "2027-01-02T00:01:00.790506+00:00",
+      "duree_jours": 1.0,
+      "prix_entree": 1596.85,
+      "prix_sortie": 1549.49,
+      "variation_prix_pct": -2.97,
+      "net_usd": -3.37,
+      "levier_max": 1.0,
+      "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
+     },
      {
       "token": "BTC",
       "ouverture": "2026-11-05T15:07:36.596114+00:00",
@@ -1280,47 +1275,35 @@
    },
    "B": {
     "nom": "B - x1,5 fixe",
-    "equity": 945.66,
-    "pct": -5.43,
-    "cash": 790.99,
-    "exposition": 154.67,
-    "levier_effectif": 0.16,
-    "baisse_max_pct": 5.4,
-    "nb_trades": 3,
+    "equity": 944.41,
+    "pct": -5.56,
+    "cash": 944.41,
+    "exposition": 0,
+    "levier_effectif": 0.0,
+    "baisse_max_pct": 5.6,
+    "nb_trades": 4,
     "gagnants": 0,
-    "frais": 1.33,
+    "frais": 1.45,
     "funding": 0.7,
-    "positions": [
-     {
-      "token": "ETH",
-      "sens": "LONG",
-      "levier": 1.5,
-      "etage": 1,
-      "valeur": 154.67,
-      "pct_compte": 16.4,
-      "prix_entree": 1596.85,
-      "prix": 1560.93,
-      "variation_prix_pct": -2.25,
-      "pnl_latent_usd": -3.56,
-      "pnl_net_usd": -3.72,
-      "pnl_pct_compte": -0.39,
-      "stop_protection": 917.1047693361455,
-      "stop_dist_pct": -41.2,
-      "sortie_totale": 1595.2122,
-      "sortie_dist_pct": 2.2,
-      "reduction_prochaine": null,
-      "ouverture": "2027-01-01T00:00:59.772564+00:00",
-      "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1.5",
-      "frais": 0.12,
-      "funding": 0.04
-     }
-    ],
+    "positions": [],
     "attente": {
      "BTC": 0,
      "ETH": 0,
      "SOL": 0
     },
     "trades_recents": [
+     {
+      "token": "ETH",
+      "ouverture": "2027-01-01T00:00:59.772564+00:00",
+      "cloture": "2027-01-02T00:01:00.790506+00:00",
+      "duree_jours": 1.0,
+      "prix_entree": 1596.85,
+      "prix_sortie": 1549.49,
+      "variation_prix_pct": -2.97,
+      "net_usd": -4.97,
+      "levier_max": 1.5,
+      "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
+     },
      {
       "token": "BTC",
       "ouverture": "2026-11-05T15:07:36.596114+00:00",
@@ -1361,47 +1344,35 @@
    },
    "C": {
     "nom": "C - Module (max x1,5)",
-    "equity": 963.62,
-    "pct": -3.64,
-    "cash": 858.68,
-    "exposition": 104.93,
-    "levier_effectif": 0.11,
-    "baisse_max_pct": 3.6,
-    "nb_trades": 3,
+    "equity": 962.77,
+    "pct": -3.72,
+    "cash": 962.77,
+    "exposition": 0,
+    "levier_effectif": 0.0,
+    "baisse_max_pct": 3.7,
+    "nb_trades": 4,
     "gagnants": 0,
-    "frais": 0.89,
+    "frais": 0.97,
     "funding": 0.47,
-    "positions": [
-     {
-      "token": "ETH",
-      "sens": "LONG",
-      "levier": 1.0,
-      "etage": 1,
-      "valeur": 104.93,
-      "pct_compte": 10.9,
-      "prix_entree": 1596.85,
-      "prix": 1560.93,
-      "variation_prix_pct": -2.25,
-      "pnl_latent_usd": -2.41,
-      "pnl_net_usd": -2.52,
-      "pnl_pct_compte": -0.26,
-      "stop_protection": 917.1047693361455,
-      "stop_dist_pct": -41.2,
-      "sortie_totale": 1595.2122,
-      "sortie_dist_pct": 2.2,
-      "reduction_prochaine": null,
-      "ouverture": "2027-01-01T00:00:59.772564+00:00",
-      "raison": "1/3 moyennes depassees (MM50 ok, MM100 non, MM200 non), distance MM50 0.0 ATR -> levier x1",
-      "frais": 0.08,
-      "funding": 0.03
-     }
-    ],
+    "positions": [],
     "attente": {
      "BTC": 0,
      "ETH": 0,
      "SOL": 0
     },
     "trades_recents": [
+     {
+      "token": "ETH",
+      "ouverture": "2027-01-01T00:00:59.772564+00:00",
+      "cloture": "2027-01-02T00:01:00.790506+00:00",
+      "duree_jours": 1.0,
+      "prix_entree": 1596.85,
+      "prix_sortie": 1549.49,
+      "variation_prix_pct": -2.97,
+      "net_usd": -3.37,
+      "levier_max": 1.0,
+      "raison_sortie": "prix sous les 3 moyennes (fin de tendance)"
+     },
      {
       "token": "BTC",
       "ouverture": "2026-11-05T15:07:36.596114+00:00",
@@ -1442,8 +1413,8 @@
    }
   },
   "garder": {
-   "equity": 640.76,
-   "pct": -35.92
+   "equity": 636.96,
+   "pct": -36.3
   }
  }
 }
